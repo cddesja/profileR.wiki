@@ -1,12 +1,12 @@
 *** Thanks!
 
-Thank you for your interest in the *profileR* package! If you have any suggestions or encounter any unexpected issues, please open GitHub Issue. We also warmly welcome contributions, so please feel free to submit a pull request.
+Thank you for your interest in the *profileR* package! If you have any suggestions or encounter any unexpected issues, please open an [[https://github.com/cddesja/profileR/issues/new][issue]]. We also warmly welcome [[https://github.com/cddesja/profileR/blob/master/CODE_OF_CONDUCT.md][contributions]], so please feel free to submit a pull request.
 
 ***  Verifying that *profileR*
 
 There are two steps as a user of *profileR* that you can do to verify the functionality of *profileR*.
 
-1. Verify that *profileR* has installed correctly.
+**** Verify that *profileR* has installed correctly.
 
 To check this, run the following two commands,
 
@@ -15,9 +15,9 @@ install.packages("profileR")
 library(profileR)
 #+END_SRC
 
-If you receive no output in the R Console, then *profileR* has installed correctly. It is possible, that a dependency has not installed correctly. If you get a warning or error message, please open an issue. 
+If you receive no output in the R Console, then *profileR* has installed correctly. It is possible, that a dependency has not installed correctly. If you get a warning or error message, please open an [[https://github.com/cddesja/profileR/issues/new][issue]]. 
  
-2. Checking the examples
+**** Checking the examples
 
 Below is the output from the examples, which can be used to verify that the program is properly functioning on your computer. 
 
